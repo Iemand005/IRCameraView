@@ -2,6 +2,12 @@
 
 Get access to your infrared and depth cameras on Windows!
 
+I would like to thank everyone for helping my project reach 100 stars on GitHub! To celebrate the success of the application, I published it on the Microsoft Store so everyone can use it and install it with one click and receive automatic updates. I also designed a little logo for the app in Blender:
+
+![image](./Assets/Square150x150Logo.scale-200.png)
+
+I hope you like it! Enjoy being able to see infrared :)
+
 ## Download
 
 Download the [latest stable release](https://github.com/Iemand005/IRCameraView/releases/latest).
