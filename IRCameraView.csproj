@@ -6,18 +6,25 @@
     <RootNamespace>IRCameraView</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <Platforms>x86;x64;ARM64</Platforms>
-	<RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
-    <PublishProfile>win-$(Platform).pubxml</PublishProfile>
+    <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
     <UseWinUI>true</UseWinUI>
-	<WinUISDKReferences>false</WinUISDKReferences>
-	<EnableMsixTooling>true</EnableMsixTooling>
-	<Nullable>enable</Nullable>
-	<!--<PublishSingleFile>true</PublishSingleFile>-->
-	<!--<SelfContained>true</SelfContained>-->
-	  <WindowsAppSDKSelfContained>false</WindowsAppSDKSelfContained>
-	<RuntimeIdentifier>win-x64</RuntimeIdentifier>
-	<!--<WindowsPackageType>None</WindowsPackageType>-->
-	<!--<CreateMSIXPackage>True</CreateMSIXPackage>-->
+    <WinUISDKReferences>false</WinUISDKReferences>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Nullable>enable</Nullable>
+    <WindowsAppSDKSelfContained>false</WindowsAppSDKSelfContained>
+
+    <!--
+      Contributors don't have the author's signing certificate, so keep package
+      signing off unless it is explicitly requested. Microsoft Store upload
+      packages are unsigned too; the Store signs them during ingestion.
+    -->
+    <AppxPackageSigningEnabled Condition="'$(AppxPackageSigningEnabled)' == ''">false</AppxPackageSigningEnabled>
+    <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
+
+    <!-- Use the RuntimeIdentifier that matches the platform being built. -->
+    <RuntimeIdentifier Condition="'$(Platform)' == 'ARM64'">win-arm64</RuntimeIdentifier>
+    <RuntimeIdentifier Condition="'$(Platform)' == 'x86'">win-x86</RuntimeIdentifier>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
   </PropertyGroup>
 
   <ItemGroup>
@@ -47,9 +54,6 @@
   <PropertyGroup Label="Globals">
     <WebView2EnableCsWinRTProjection>False</WebView2EnableCsWinRTProjection>
     <GenerateAppInstallerFile>True</GenerateAppInstallerFile>
-    <AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
-    <PackageCertificateThumbprint>41F4A92EA2D2128BDFBA4694A00447670F37D35A</PackageCertificateThumbprint>
-    <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
     <AppxAutoIncrementPackageRevision>False</AppxAutoIncrementPackageRevision>
     <AppxSymbolPackageEnabled>False</AppxSymbolPackageEnabled>
     <GenerateTestArtifacts>True</GenerateTestArtifacts>
