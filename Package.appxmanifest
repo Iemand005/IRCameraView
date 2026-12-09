@@ -8,7 +8,7 @@
   IgnorableNamespaces="uap rescap">
 
   <Identity
-    Name="29c7c318-25a3-4626-a539-ba4f95f8b602"
+    Name="Foxyz.IRCamera"
     Publisher="CN=A1A20172-41C4-49BA-8C2A-CA19143766D2"
     Version="0.1.5.0" />
 
