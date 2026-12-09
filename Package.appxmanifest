@@ -8,14 +8,14 @@
   IgnorableNamespaces="uap rescap">
 
   <Identity
-    Name="29c7c318-25a3-4626-a539-ba4f95f8b602"
-    Publisher="CN=Lasse Lauwerys"
+    Name="Foxyz.IRCamera"
+    Publisher="CN=A1A20172-41C4-49BA-8C2A-CA19143766D2"
     Version="0.1.5.0" />
 
-  <mp:PhoneIdentity PhoneProductId="29c7c318-25a3-4626-a539-ba4f95f8b602" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
+  <mp:PhoneIdentity PhoneProductId="Foxyz.IRCamera" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>IRCameraView</DisplayName>
+    <DisplayName>Foxyz</DisplayName>
     <PublisherDisplayName>Foxyz</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -34,7 +34,7 @@
       Executable="$targetnametoken$.exe"
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="IRCameraView"
+        DisplayName="Foxyz"
         Description="IRCameraView"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
