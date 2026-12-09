@@ -7,9 +7,9 @@
   IgnorableNamespaces="uap mp">
 
   <Identity
-    Name="d23589a9-56e5-46c0-bc8a-99873e2bbd24"
+    Name="IRCameraViewUWP"
     Publisher="CN=Lasse Lauwerys"
-    Version="0.1.4.0" />
+    Version="0.1.5.0" />
 
   <mp:PhoneIdentity PhoneProductId="d23589a9-56e5-46c0-bc8a-99873e2bbd24" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
