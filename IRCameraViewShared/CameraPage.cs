@@ -539,19 +539,12 @@ namespace IRCameraView
 
         private static async Task<StorageFolder> GetVideosFolderAsync()
         {
-            try
-            {
-                return await KnownFolders.VideosLibrary.CreateFolderAsync(
-                    "IRCameraView", CreationCollisionOption.OpenIfExists);
-            }
-            catch (Exception)
-            {
-                var path = Path.Combine(
-                    Environment.GetFolderPath(Environment.SpecialFolder.MyVideos),
-                    "IRCameraView");
-                Directory.CreateDirectory(path);
-                return await StorageFolder.GetFolderFromPathAsync(path);
-            }
+            // Use the user's Videos folder directly (works both packaged and unpackaged).
+            var path = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.MyVideos),
+                "IRCameraView");
+            Directory.CreateDirectory(path);
+            return await StorageFolder.GetFolderFromPathAsync(path);
         }
 
         private void EnableMargin()

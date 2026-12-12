@@ -410,21 +410,12 @@ namespace IRCameraView
 
 		private static async Task<StorageFolder> GetPicturesFolderAsync()
 		{
-			try
-			{
-				return await KnownFolders.PicturesLibrary.CreateFolderAsync(
-					"IRCameraView", CreationCollisionOption.OpenIfExists);
-			}
-			catch (Exception)
-			{
-				// Unpackaged debug builds (and machines where the library
-				// capability is unavailable) can still use the real folder.
-				var path = Path.Combine(
-					Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
-					"IRCameraView");
-				Directory.CreateDirectory(path);
-				return await StorageFolder.GetFolderFromPathAsync(path);
-			}
+			// Use the user's Pictures folder directly (works both packaged and unpackaged).
+			var path = Path.Combine(
+				Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
+				"IRCameraView");
+			Directory.CreateDirectory(path);
+			return await StorageFolder.GetFolderFromPathAsync(path);
 		}
 
 		private void ThrowIfDisposed()
