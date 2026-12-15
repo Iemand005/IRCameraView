@@ -6,6 +6,9 @@ I would like to thank everyone for helping my project reach 100 stars on GitHub!
 
 ![image](./Assets/Square150x150Logo.scale-200.png)
 
+[![Get it on the Microsoft Store!](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9N4BDZ29G4GM?hl=en-us&gl=BE&ocid=pdpshare)
+
+
 I hope you like it! Enjoy being able to see infrared :)
 
 ## Download
