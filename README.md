@@ -2,11 +2,17 @@
 
 Get access to your infrared and depth cameras on Windows!
 
+Thanks a lot to everyone for using my app! To celebrate reaching 100 stars on GitHub, I've gone ahead and published the app on the Microsoft Store!
+
+[![Get it on the Microsoft Store!](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9N4BDZ29G4GM?hl=en-us&gl=BE&ocid=pdpshare)
+
+I hope you like it :)
+
+
 I would like to thank everyone for helping my project reach 100 stars on GitHub! To celebrate the success of the application, I published it on the Microsoft Store so everyone can use it and install it with one click and receive automatic updates. I also designed a little logo for the app in Blender:
 
 ![image](./Assets/Square150x150Logo.scale-200.png)
 
-[![Get it on the Microsoft Store!](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9N4BDZ29G4GM?hl=en-us&gl=BE&ocid=pdpshare)
 
 
 I hope you like it! Enjoy being able to see infrared :)
